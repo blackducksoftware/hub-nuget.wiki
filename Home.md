@@ -6,7 +6,7 @@ The hub-nuget project is currently developed with Visual Studio 2015 (Community 
 
 ### Setup
 
-Once the repository is cloned, and the IDE is setup, open the Solution file and Choose "Project -> Build". This will runa nuget restore, downloading dependencies
+Once the repository is cloned, and the IDE is setup, open the Solution file and Choose "Project -> Build". This will run a nuget restore, downloading dependencies
 
 ### Running Tests
 
